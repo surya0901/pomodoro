@@ -1,5 +1,7 @@
 # Pomodoro
 
+**[Live demo](https://surya0901.github.io/pomodoro/)**
+
 A pomodoro timer for the browser: 25 minutes of focus, a 5 minute break, and a longer break after every fourth session. The time shows in the tab title, so it works from a pinned tab.
 
 ![Focus session with 17:47 remaining](docs/focus.png)

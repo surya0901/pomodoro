@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>25:00 · Focus</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='9' r='6' fill='%23b23a2b'/%3E%3Cpath d='M8 1v4' stroke='%232f6f5e' stroke-width='2'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-phase="focus">
+    <div id="bar" class="bar" aria-hidden="true"></div>
+
+    <main>
+      <p id="phase" class="phase">Focus</p>
+      <p id="time" class="time" role="timer" aria-live="off">25:00</p>
+
+      <div class="actions">
+        <button id="toggle" class="primary" type="button">Start</button>
+        <button id="reset" type="button">Reset</button>
+        <button id="skip" type="button">Skip</button>
+      </div>
+
+      <p class="rounds">
+        <span id="dots" class="dots" aria-hidden="true"></span>
+        <span id="rounds-text"></span>
+      </p>
+    </main>
+
+    <details class="settings">
+      <summary>Settings</summary>
+      <form id="settings">
+        <label>Focus <input name="focus" type="number" min="1" max="120" /> min</label>
+        <label>Short break <input name="short" type="number" min="1" max="60" /> min</label>
+        <label>Long break <input name="long" type="number" min="1" max="60" /> min</label>
+        <label>Long break every <input name="every" type="number" min="2" max="8" /> sessions</label>
+        <label class="check"><input name="sound" type="checkbox" /> Chime when a session ends</label>
+        <label class="check"><input name="notify" type="checkbox" /> Desktop notification</label>
+      </form>
+      <p class="keys">Space starts and pauses. R resets. S skips.</p>
+    </details>
+
+    <script type="module" src="src/app.js"></script>
+  </body>
+</html>
